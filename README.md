@@ -143,7 +143,7 @@ A room-booking platform designed to help university students explore accommodati
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Mezba-Morsalin&theme=github-dark-blue&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=mezba-codes&theme=github-dark-blue&hide_border=true"
     width="90%"
     alt="GitHub Contribution Streak"
   />
@@ -151,12 +151,12 @@ A room-booking platform designed to help university students explore accommodati
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mezba-Morsalin&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mezba-codes&theme=github_dark"
     width="44%"
     alt="Repositories per language"
   />
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mezba-Morsalin&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mezba-codes&theme=github_dark"
     width="44%"
     alt="Most committed languages"
   />
@@ -164,12 +164,12 @@ A room-booking platform designed to help university students explore accommodati
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=Mezba-Morsalin&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=4b9cd3&icon_color=4b9cd3&text_color=c9d1d9"
+    src="https://github-stats-extended.vercel.app/api?username=mezba-codes&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=4b9cd3&icon_color=4b9cd3&text_color=c9d1d9"
     width="44%"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mezba-Morsalin&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=4b9cd3&text_color=c9d1d9"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=mezba-codes&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=4b9cd3&text_color=c9d1d9"
     width="44%"
     alt="Top Languages"
   />
@@ -177,7 +177,7 @@ A room-booking platform designed to help university students explore accommodati
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mezba-Morsalin&theme=github_dark&utcOffset=6"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mezba-codes&theme=github_dark&utcOffset=6"
     width="80%"
     alt="Productive Time"
   />
@@ -214,7 +214,7 @@ A room-booking platform designed to help university students explore accommodati
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mezba-Morsalin&style=flat-square&color=3B82F6&label=Profile+Views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mezba-codes&style=flat-square&color=3B82F6&label=Profile+Views" alt="Profile views" />
 </p>
 
 <p align="center">
